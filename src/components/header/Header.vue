@@ -3,7 +3,7 @@
 		class="min-h-screen flex items-center justify-center bg-gradient-to-r from-[#140f04] to-[#3b3b3b]"
 	>
 		<div
-			class="w-[1300px] h-[800px] bg-gradient-to-r from-[#3f3a1b] to-[#000000]"
+			class="w-[1300px] h-[800px] bg-gradient-to-r from-[#3f3a1b] to-[#000000] rounded-[30px]"
 		>
 			<Avatar
 				image="https://primefaces.org/cdn/primevue/images/organization/walter.jpg"
